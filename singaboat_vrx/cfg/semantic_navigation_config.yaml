@@ -1,0 +1,13 @@
+singaboat_semantic_navigation:
+  ros__parameters:
+    k_rho: 0.0
+    k_alpha: 0.0
+    k_beta: 0.0
+    max_lin_vel: 0.0
+    max_ang_vel: 0.0
+
+    gps_offset: 0.0
+    min_radius: 0.0
+    max_radius: 0.0
+    thresh_dist: 0.0
+    debug: 0

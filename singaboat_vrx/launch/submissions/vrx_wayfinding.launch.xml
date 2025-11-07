@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<launch>
+
+  <node pkg="singaboat_vrx" exec="singaboat_wayfinding.py" name="singaboat_wayfinding" output="screen"/>
+
+  <node pkg="singaboat_vrx" exec="singaboat_inverse_kinematics.py" name="singaboat_inverse_kinematics" output="screen"/>
+
+</launch>

@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+
+  <node pkg="singaboat_vrx" exec="singaboat_task_manager.py" name="singaboat_task_manager" output="screen"/>
+
+</launch>
+

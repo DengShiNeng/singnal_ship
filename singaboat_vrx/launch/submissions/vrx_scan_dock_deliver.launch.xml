@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<launch>
+
+  <node pkg="singaboat_vrx" exec="singaboat_mission_manager.py" name="singaboat_mission_manager" output="screen"/>
+
+  <node pkg="singaboat_vrx" exec="singaboat_scan_dock_deliver.py" name="singaboat_scan_dock_deliver" output="screen"/>
+
+  <node pkg="singaboat_vrx" exec="singaboat_inverse_kinematics.py" name="singaboat_inverse_kinematics" output="screen"/>
+
+</launch>

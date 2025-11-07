@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<launch>
+
+  <node pkg="singaboat_vrx" exec="singaboat_mission_manager.py" name="singaboat_mission_manager" output="screen"/>
+
+  <node pkg="singaboat_vrx" exec="singaboat_scene_perception.py" name="singaboat_scene_perception" output="screen"/>
+
+  <node pkg="singaboat_vrx" exec="singaboat_gymkhana_challenge.py" name="singaboat_gymkhana_challenge" output="screen"/>
+
+  <node pkg="singaboat_vrx" exec="singaboat_inverse_kinematics.py" name="singaboat_inverse_kinematics" output="screen"/>
+
+</launch>
+

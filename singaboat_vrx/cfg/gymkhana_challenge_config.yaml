@@ -1,0 +1,9 @@
+singaboat_gymkhana_challenge:
+  ros__parameters:
+    gps_offset: 0.0
+    min_goal_tol: 0.0
+    max_goal_tol: 0.0
+    collision_tol: 0.0
+    collision_fov: 0.0
+    debug: false
+    

@@ -1,0 +1,31 @@
+singaboat_wayfinding:
+  ros__parameters:
+    gps_offset: 0.0
+
+    G2G_kP: 0.0
+    G2G_kI: 0.0
+    G2G_kD: 0.0
+    G2G_kS: 0.0
+
+    SK_Vx_kP: 0.0
+    SK_Vx_kI: 0.0
+    SK_Vx_kD: 0.0
+    SK_Vx_kS: 0.0
+
+    SK_Vy_kP: 0.0
+    SK_Vy_kI: 0.0
+    SK_Vy_kD: 0.0
+    SK_Vy_kS: 0.0
+
+    SK_Wz_kP: 0.0
+    SK_Wz_kI: 0.0
+    SK_Wz_kD: 0.0
+    SK_Wz_kS: 0.0
+
+    goal_tol: 0.0
+    v_const: 0.0
+    v_limit: 0.0
+    pos_tol: 0.0
+    rot_tol: 0.0
+
+    debug: 0

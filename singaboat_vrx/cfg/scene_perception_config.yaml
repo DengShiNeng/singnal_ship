@@ -1,0 +1,8 @@
+singaboat_scene_perception:
+  ros__parameters:
+    min_gate_width: 0.0
+    max_gate_width: 0.0
+    dist_to_gate: 0.0
+    gps_offset: 0.0
+    lidar_offset: 0.0
+    debug: 0

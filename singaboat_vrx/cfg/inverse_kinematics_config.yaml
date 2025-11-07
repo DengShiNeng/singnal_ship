@@ -1,0 +1,8 @@
+singaboat_inverse_kinematics:
+  ros__parameters:
+    thrust_factor: 0.0
+    v_x_gain: 0.0
+    v_y_gain: 0.0
+    w_z_gain: 0.0
+    half_beam: 0.0
+    debug: false
